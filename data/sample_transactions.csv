@@ -1,0 +1,4 @@
+id;date;description;amount;type
+I1;2026-01-01;Stipendio;1200;INCOME
+E1;2026-01-02;Affitto;500;EXPENSE
+E2;2026-01-03;Spesa;200;EXPENSE
